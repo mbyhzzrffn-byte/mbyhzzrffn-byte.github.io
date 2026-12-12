@@ -1,0 +1,113 @@
+{
+  "issue": 3,
+  "slug": "fishoil",
+  "title": "魚油：先看每 1000mg Omega-3",
+  "subtitle": "以查核頁 EPA+DHA 標示合計｜總價 ÷ 總毫克數 × 1000｜蝦皮官方旗艦店即時查核 2026-12-13",
+  "checked_date": "2026-12-13",
+  "sub_id": "upfishoilp3",
+  "footer_note": "毫克數依各查核頁 EPA+DHA 標示；商品頁標價不含運、不含券後價，實際價格依賣場為準。包裝標示提醒：對魚過敏、服用抗凝血劑者請先諮詢醫師。",
+  "groups": [
+    {
+      "id": "single",
+      "title": "單方・每日 2 粒",
+      "color": "teal"
+    },
+    {
+      "id": "small",
+      "title": "小顆 4 顆一份／蝦紅素複方",
+      "color": "amber"
+    }
+  ],
+  "products": [
+    {
+      "group": "single",
+      "rank": 1,
+      "name": "娘家 極好85%魚油 60粒",
+      "brand": "娘家",
+      "store": "蝦皮 娘家官方旗艦館",
+      "price": 990,
+      "unit_price_per_1000mg": 32.71,
+      "total_mg": 30270,
+      "spec_note": "1009mg/2粒（EPA 605 + DHA 404）・每日 2 粒",
+      "basis": "每1000mg Omega-3（總價÷30,270mg×1000）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/70MQMJsMde",
+      "official_url": "https://shopee.tw/product/1350473546/42168005639"
+    },
+    {
+      "group": "single",
+      "rank": 2,
+      "name": "悠活原力 80%深海黃金魚油 60粒",
+      "brand": "悠活原力",
+      "store": "蝦皮 悠活原力官方旗艦店",
+      "price": 1000,
+      "unit_price_per_1000mg": 34.72,
+      "total_mg": 28800,
+      "spec_note": "480mg/粒・rTG",
+      "basis": "每1000mg Omega-3（總價÷28,800mg×1000）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/7AfqYcrjIh",
+      "official_url": "https://shopee.tw/product/1778234/4810912721"
+    },
+    {
+      "group": "single",
+      "rank": 3,
+      "name": "好好生醫 魚悅魚油85% 60顆",
+      "brand": "好好生醫",
+      "store": "蝦皮 好好生醫官方旗艦館",
+      "price": 1279,
+      "unit_price_per_1000mg": 44.41,
+      "total_mg": 28800,
+      "spec_note": "960mg/2粒・rTG",
+      "basis": "每1000mg Omega-3（總價÷28,800mg×1000）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/7KzGkvr5xk",
+      "official_url": "https://shopee.tw/product/478036126/43907295174"
+    },
+    {
+      "group": "single",
+      "rank": 4,
+      "name": "大研生醫 德國頂級魚油 60粒",
+      "brand": "大研生醫",
+      "store": "蝦皮 大研生醫官方旗艦館",
+      "price": 1320,
+      "unit_price_per_1000mg": 45.83,
+      "total_mg": 28800,
+      "spec_note": "960mg/2粒・rTG",
+      "basis": "每1000mg Omega-3（總價÷28,800mg×1000）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/7VIgxEqScn",
+      "official_url": "https://shopee.tw/product/189221612/6102620586"
+    },
+    {
+      "group": "small",
+      "rank": 1,
+      "name": "達摩本草 92% rTG魚油EX 30顆",
+      "brand": "達摩本草",
+      "store": "蝦皮 達摩本草官方旗艦館",
+      "price": 490,
+      "unit_price_per_1000mg": 64.81,
+      "total_mg": 7560,
+      "spec_note": "252mg/顆・每日 4 顆",
+      "basis": "每1000mg Omega-3（總價÷7,560mg×1000）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/7fc79XppHq",
+      "official_url": "https://shopee.tw/product/60224952/25862440660"
+    },
+    {
+      "group": "small",
+      "rank": 2,
+      "name": "白蘭氏 即萃蝦紅素魚油EX 60顆",
+      "brand": "白蘭氏",
+      "store": "蝦皮 白蘭氏官方直營",
+      "price": 1772,
+      "unit_price_per_1000mg": 71.16,
+      "total_mg": 24900,
+      "spec_note": "830mg/2顆・含蝦紅素",
+      "basis": "每1000mg Omega-3（總價÷24,900mg×1000）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/80ExYAeOJd",
+      "official_url": "https://shopee.tw/product/219820297/23872291999"
+    }
+  ]
+}
