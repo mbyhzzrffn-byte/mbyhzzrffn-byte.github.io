@@ -2,10 +2,9 @@
   "issue": 3,
   "slug": "fishoil",
   "title": "魚油：先看每 1000mg Omega-3",
-  "subtitle": "以查核頁 EPA+DHA 標示合計｜總價 ÷ 總毫克數 × 1000｜蝦皮官方旗艦店即時查核 2026-12-13",
+  "subtitle": "總價 ÷ 總毫克數 × 1000（以 EPA+DHA 標示合計）",
   "checked_date": "2026-12-13",
   "sub_id": "upfishoilp3",
-  "footer_note": "毫克數依各查核頁 EPA+DHA 標示；商品頁標價不含運、不含券後價，實際價格依賣場為準。包裝標示提醒：對魚過敏、服用抗凝血劑者請先諮詢醫師。",
   "groups": [
     {
       "id": "single",
@@ -109,5 +108,8 @@
       "url": "https://s.shopee.tw/80ExYAeOJd",
       "official_url": "https://shopee.tw/product/219820297/23872291999"
     }
-  ]
+  ],
+  "unit_label": "1000mg",
+  "unit_decimals": 2,
+  "hint": "◀ 單位價越低＝同樣 1000mg 越便宜"
 }

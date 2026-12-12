@@ -1,14 +1,5 @@
 #!/usr/bin/env python3
-"""Build static pages for 單位價格實驗室 · @hgr7371.
-
-Usage:
-  python3 build.py            # render every data/<slug>.json -> <slug>/index.html, plus hub index.html
-  python3 build.py fishoil    # render only data/fishoil.json -> fishoil/index.html, plus hub
-
-To change links/prices: edit data/<slug>.json, then run
-  python3 build.py && git add -A && git commit -m "update" && git push
-The official product page is kept in "official_url" for reference.
-"""
+"""Build static pages for 單位價格實驗室 · @hgr7371."""
 import html
 import json
 import sys
@@ -49,7 +40,6 @@ section.group{background:#fff;border-radius:14px;padding:12px 12px 4px;margin:0 
 .badge{display:inline-block;font-size:12px;color:#1a7f37;background:#eaf6ec;border:1px solid #cde9d3;border-radius:999px;padding:1px 8px;margin:0 0 10px}
 .btn{display:block;text-align:center;text-decoration:none;font-size:16px;font-weight:700;color:#fff;background:#ee4d2d;border-radius:10px;padding:11px 12px}
 .btn:active{opacity:.85}
-footer.note{font-size:12.5px;color:#57606a;background:#fff;border-radius:10px;padding:10px 12px;margin-top:6px}
 .issues{list-style:none;padding:0;margin:10px 0}
 .issues li{margin:0 0 10px}
 .issues a{display:block;background:#fff;border-radius:12px;padding:14px;text-decoration:none;color:#1f2328;font-weight:700;font-size:16px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
@@ -73,12 +63,15 @@ def fmt_price(n):
 
 def render_issue(slug):
     d = json.loads((DATA / f"{slug}.json").read_text(encoding="utf-8"))
+    unit_label = d.get("unit_label", "1000mg")
+    unit_decimals = int(d.get("unit_decimals", 2))
+    hint = d.get("hint", f"◀ 單位價越低＝每 {unit_label} 越便宜")
     parts = [
         '<div class="nav"><a href="../">← 全部期數總索引</a></div>',
         '<header class="top">',
         f"<h1>{e(d['title'])}</h1>",
         f"<p class=\"sub\">{e(d['subtitle'])}</p>",
-        '<p class="hint">◀ 單位價越低＝同樣 1000mg 越便宜</p>',
+        f'<p class="hint">{e(hint)}</p>',
         "</header>",
     ]
     for g in d["groups"]:
@@ -88,12 +81,13 @@ def render_issue(slug):
         parts.append(f'<section class="group {e(g.get("color", "teal"))}">')
         parts.append(f"<h2>{e(g['title'])}</h2>")
         for p in items:
+            uval = p.get("unit_price", p.get("unit_price_per_1000mg", 0))
             parts.append('<article class="card">')
             parts.append('<div class="row">')
             parts.append(f'<p class="name"><span class="rank">{int(p["rank"])}</span>{e(p["name"])}</p>')
             parts.append(f'<div class="total">總價 {fmt_price(p["price"])}</div>')
             parts.append("</div>")
-            parts.append(f'<div class="unit">NT${p["unit_price_per_1000mg"]:.2f} / 1000mg</div>')
+            parts.append(f'<div class="unit">NT${uval:.{unit_decimals}f} / {e(unit_label)}</div>')
             if p.get("spec_note"):
                 parts.append(f'<p class="spec">{e(p["spec_note"])}</p>')
             parts.append(f'<div class="badge">✅ {e(p["store"])}</div>')
@@ -102,7 +96,6 @@ def render_issue(slug):
             )
             parts.append("</article>")
         parts.append("</section>")
-    parts.append(f'<footer class="note">{e(d["footer_note"])}</footer>')
     parts.append('<div class="nav" style="margin-top:14px"><a href="../">← 全部期數總索引</a></div>')
     parts.append(f'<div class="brand">{e(SITE_NAME)}</div>')
     out = ROOT / slug
@@ -122,19 +115,19 @@ def render_hub():
         if not (ROOT / slug / "index.html").exists():
             continue
         lis.append(
-            f'<li><a href="./{e(slug)}/">第 {num} 期｜{e(d["title"])}<span>查核日期 {e(d.get("checked_date", ""))}・{len(d["products"])} 款</span></a></li>'
+            f'<li><a href="./{e(slug)}/">第 {num} 期｜{e(d["title"])}<span>{len(d["products"])} 款官方旗艦賣場</span></a></li>'
         )
     body = "\n".join([
         '<header class="top">',
         f"<h1>{e(SITE_NAME)}</h1>",
-        '<p class="sub">每期一個品類，用同一把尺比「每單位實算價」。點進各期查看品項與查核賣場。</p>',
+        '<p class="sub">每期一個品類，用同一把尺比「每單位實算價」。點進各期查看品項與官方旗艦賣場。</p>',
         "</header>",
         '<ul class="issues">',
         *lis,
         "</ul>",
         '<div class="brand">幫你爬完文了</div>',
     ])
-    (ROOT / "index.html").write_text(page(SITE_NAME, body, "單位價格實驗室：各期品項實算比較與查核賣場"), encoding="utf-8")
+    (ROOT / "index.html").write_text(page(SITE_NAME, body, "單位價格實驗室：各期品項實算比較與官方旗艦賣場"), encoding="utf-8")
 
 
 def main():
