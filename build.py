@@ -87,7 +87,7 @@ def render_issue(slug):
             parts.append(f'<p class="name"><span class="rank">{int(p["rank"])}</span>{e(p["name"])}</p>')
             parts.append(f'<div class="total">總價 {fmt_price(p["price"])}</div>')
             parts.append("</div>")
-            parts.append(f'<div class="unit">NT${uval:.{unit_decimals}f} / {e(unit_label)}</div>')
+            parts.append(f'<div class="unit">NT${uval:.{unit_decimals}f} / {e(p.get("unit_label", unit_label))}</div>')
             if p.get("spec_note"):
                 parts.append(f'<p class="spec">{e(p["spec_note"])}</p>')
             parts.append(f'<div class="badge">✅ {e(p["store"])}</div>')

@@ -1,0 +1,110 @@
+{
+  "issue": 5,
+  "slug": "laundry-pods",
+  "title": "洗衣球：先看每顆實算價",
+  "subtitle": "總價 ÷ 總顆數（支數）｜洗衣球／膠囊與棒狀洗衣霸分組對照",
+  "checked_date": "2026-12-13",
+  "sub_id": "uplaundrypodsp5",
+  "unit_label": "顆",
+  "unit_decimals": 1,
+  "hint": "◀ 單位價越低＝同樣 1 顆（支）越便宜",
+  "groups": [
+    {
+      "id": "pods",
+      "title": "洗衣球／膠囊（5 款）",
+      "color": "teal"
+    },
+    {
+      "id": "stick",
+      "title": "棒狀洗衣霸・對照組（1 款）",
+      "color": "amber"
+    }
+  ],
+  "products": [
+    {
+      "group": "pods",
+      "rank": 1,
+      "name": "加倍潔 生物酶洗衣膠囊 24顆（袋裝）",
+      "brand": "加倍潔",
+      "store": "蝦皮直營 生活超市",
+      "price": 129,
+      "total_pods": 24,
+      "unit_price": 5.4,
+      "spec_note": "24顆 × 1袋（補充袋裝・生物酶配方）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/3VmZAqsCW5",
+      "official_url": "https://shopee.tw/product/50662979/27777546684"
+    },
+    {
+      "group": "pods",
+      "rank": 2,
+      "name": "白蘭 香氛洗衣球 23顆（袋裝）",
+      "brand": "白蘭",
+      "store": "蝦皮直營 生活超市",
+      "price": 135,
+      "total_pods": 23,
+      "unit_price": 5.9,
+      "spec_note": "23顆 × 1袋（補充袋裝・香氛洗衣球）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/3g5zN9rZB8",
+      "official_url": "https://shopee.tw/product/50662979/24239513636"
+    },
+    {
+      "group": "pods",
+      "rank": 3,
+      "name": "Persil 寶瀅 三合一洗衣膠囊 60入（補充包）",
+      "brand": "Persil 寶瀅",
+      "store": "蝦皮 Henkel 漢高旗艦店",
+      "price": 429,
+      "total_pods": 60,
+      "unit_price": 7.2,
+      "spec_note": "60顆 × 1袋（三合一濃縮膠囊・補充袋裝）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/40ipllqIVE",
+      "official_url": "https://shopee.tw/product/634781817/17329353725"
+    },
+    {
+      "group": "pods",
+      "rank": 4,
+      "name": "ARIEL 4D 洗衣膠囊 60顆（袋裝）",
+      "brand": "Ariel",
+      "store": "蝦皮直營 生活超市",
+      "price": 488,
+      "total_pods": 60,
+      "unit_price": 8.1,
+      "spec_note": "60顆 × 1袋（日本進口・補充袋裝・室內晾衣款可選）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/4B2Fy4pfAH",
+      "official_url": "https://shopee.tw/product/50662979/56263887322"
+    },
+    {
+      "group": "pods",
+      "rank": 5,
+      "name": "橘子工坊 天然洗衣膠囊 54顆",
+      "brand": "橘子工坊",
+      "store": "蝦皮直營 生活超市",
+      "price": 445,
+      "total_pods": 54,
+      "unit_price": 8.2,
+      "spec_note": "54顆 × 1盒（盒裝洗衣膠囊・橘油配方・不含香精）",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/2gDSBLChog",
+      "official_url": "https://shopee.tw/product/50662979/42562575718"
+    },
+    {
+      "group": "stick",
+      "rank": 1,
+      "name": "一匙靈 極效洗衣霸 51入",
+      "brand": "一匙靈",
+      "store": "蝦皮 花王旗艦館",
+      "price": 329,
+      "total_pods": 51,
+      "unit_price": 6.5,
+      "unit_label": "支",
+      "spec_note": "棒狀免量倒洗衣霸（51入，NT$6.5/支）｜非洗衣球／膠囊，獨立分組對照",
+      "checked_date": "2026-12-13",
+      "url": "https://s.shopee.tw/3qPPZSqvqB",
+      "official_url": "https://shopee.tw/product/129737734/23175790681"
+    }
+  ]
+}
