@@ -92,7 +92,7 @@ def render_issue(slug):
                 parts.append(f'<p class="spec">{e(p["spec_note"])}</p>')
             parts.append(f'<div class="badge">✅ {e(p["store"])}</div>')
             parts.append(
-                f'<a class="btn" href="{e(p["url"], quote=True)}" target="_blank" rel="noopener noreferrer">前往官方旗艦賣場 →</a>'
+                f'<a class="btn" href="{e(p["url"], quote=True)}" target="_blank" rel="noopener noreferrer">前往蝦皮賣場 →</a>'
             )
             parts.append("</article>")
         parts.append("</section>")
