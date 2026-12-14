@@ -1,0 +1,100 @@
+{
+  "issue": 6,
+  "slug": "lutein",
+  "title": "葉黃素：先看每 10mg 實算價",
+  "subtitle": "總價 ÷（總粒數 × 每粒 mg）× 10｜5 款游離型・每天 1 粒",
+  "checked_date": "2026-12-14",
+  "sub_id": "upluteinp6",
+  "unit_label": "10mg",
+  "unit_decimals": 1,
+  "hint": "◀ 單位價越低＝同樣 10mg 葉黃素越便宜",
+  "groups": [
+    {
+      "id": "lutein",
+      "title": "游離型葉黃素（5 款）",
+      "color": "teal"
+    }
+  ],
+  "products": [
+    {
+      "group": "lutein",
+      "name": "funcare 船井 高單位葉黃素 30顆",
+      "brand": "funcare 船井",
+      "store": "蝦皮直營 生活超市",
+      "price": 319,
+      "total_caps": 30,
+      "mg_per_cap": 30,
+      "unit_price": 3.5,
+      "daily_cost": 10.6,
+      "spec_note": "30顆 × 1盒・每顆 30mg 游離型・限量活動價（2026-12-14 頁面價）・每日成本約 NT$10.6（1粒/天）",
+      "checked_date": "2026-12-14",
+      "url": "https://s.shopee.tw/5qAVYNMqWy",
+      "official_url": "https://shopee.tw/product/50662979/55502427601",
+      "rank": 1
+    },
+    {
+      "group": "lutein",
+      "name": "日濢 Tsuie 金盞花葉黃素 30顆",
+      "brand": "Tsuie 日濢",
+      "store": "蝦皮直營 生活超市",
+      "price": 351,
+      "total_caps": 30,
+      "mg_per_cap": 30,
+      "unit_price": 3.9,
+      "daily_cost": 11.7,
+      "spec_note": "30顆 × 1盒・每顆 30mg 游離型・每日成本約 NT$11.7（1粒/天）",
+      "checked_date": "2026-12-14",
+      "url": "https://s.shopee.tw/8po77u25J5",
+      "official_url": "https://shopee.tw/product/50662979/25579456659",
+      "rank": 2
+    },
+    {
+      "group": "lutein",
+      "name": "Centrum 善存 游離型葉黃素 20mg 60粒",
+      "brand": "Centrum 善存",
+      "store": "蝦皮直營 生活超市",
+      "price": 749,
+      "total_caps": 60,
+      "mg_per_cap": 20,
+      "unit_price": 6.2,
+      "daily_cost": 12.5,
+      "spec_note": "60粒 × 1瓶・每粒 20mg 游離型・每日成本約 NT$12.5（1粒/天）",
+      "checked_date": "2026-12-14",
+      "url": "https://s.shopee.tw/6VQCLbKJB2",
+      "official_url": "https://shopee.tw/product/50662979/28185783186",
+      "rank": 3
+    },
+    {
+      "group": "lutein",
+      "name": "DHC 金盞花萃取物葉黃素 30粒",
+      "brand": "DHC",
+      "store": "蝦皮直營 生活超市",
+      "price": 389,
+      "total_caps": 30,
+      "mg_per_cap": 16,
+      "unit_price": 8.1,
+      "daily_cost": 13.0,
+      "spec_note": "30粒 × 1包・每粒 16mg 游離型・每日成本約 NT$13.0（1粒/天）",
+      "checked_date": "2026-12-14",
+      "url": "https://s.shopee.tw/60TvkgMDBz",
+      "official_url": "https://shopee.tw/product/50662979/24129458091",
+      "rank": 4
+    },
+    {
+      "group": "lutein",
+      "name": "大研生醫 葉黃素 30粒",
+      "brand": "DAIKEN BIOMEDICAL 大研生醫",
+      "store": "大研生醫品牌旗艦館",
+      "price": 1042,
+      "total_caps": 30,
+      "mg_per_cap": 10,
+      "unit_price": 34.7,
+      "daily_cost": 34.7,
+      "spec_note": "30粒 × 1盒・每粒 10mg 游離型・頁面價格區間 $1,042 起，以 1 盒最低價計・每日成本約 NT$34.7（1粒/天）",
+      "checked_date": "2026-12-14",
+      "url": "https://s.shopee.tw/6L6m9IKwW1",
+      "official_url": "https://shopee.tw/product/189221612/6103161024",
+      "rank": 5
+    }
+  ]
+}
