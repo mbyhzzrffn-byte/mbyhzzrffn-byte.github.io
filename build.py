@@ -115,19 +115,19 @@ def render_hub():
         if not (ROOT / slug / "index.html").exists():
             continue
         lis.append(
-            f'<li><a href="./{e(slug)}/">第 {num} 期｜{e(d["title"])}<span>{len(d["products"])} 款官方旗艦賣場</span></a></li>'
+            f'<li><a href="./{e(slug)}/">第 {num} 期｜{e(d["title"])}<span>{len(d["products"])} 款實算品項</span></a></li>'
         )
     body = "\n".join([
         '<header class="top">',
         f"<h1>{e(SITE_NAME)}</h1>",
-        '<p class="sub">每期一個品類，用同一把尺比「每單位實算價」。點進各期查看品項與官方旗艦賣場。</p>',
+        '<p class="sub">每期一個品類，用同一把尺比「每單位實算價」。點進各期查看品項與蝦皮賣場。</p>',
         "</header>",
         '<ul class="issues">',
         *lis,
         "</ul>",
         '<div class="brand">幫你爬完文了</div>',
     ])
-    (ROOT / "index.html").write_text(page(SITE_NAME, body, "單位價格實驗室：各期品項實算比較與官方旗艦賣場"), encoding="utf-8")
+    (ROOT / "index.html").write_text(page(SITE_NAME, body, "單位價格實驗室：各期品項實算比較與蝦皮賣場"), encoding="utf-8")
 
 
 def main():
