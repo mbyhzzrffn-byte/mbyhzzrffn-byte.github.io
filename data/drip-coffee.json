@@ -2,7 +2,7 @@
   "issue": 7,
   "slug": "drip-coffee",
   "title": "濾掛咖啡：先看每 10g 實算價",
-  "subtitle": "總價 ÷（包數 × 每包克數）× 10｜6 款蝦皮熱賣濾掛",
+  "subtitle": "總價 ÷（包數 × 每包克數）× 10｜5 款蝦皮熱賣濾掛",
   "checked_date": "2026-12-15",
   "sub_id": "updripcoffeep7",
   "unit_label": "10g",
@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "drip",
-      "title": "濾掛咖啡（6 款）",
+      "title": "濾掛咖啡（5 款）",
       "color": "teal"
     }
   ],
@@ -87,7 +87,7 @@
       "grams_per_bag": 8,
       "unit_price": 10.9,
       "price_per_bag": 8.8,
-      "spec_note": "12包 × 8g・每包約 NT$8.8・折扣價；賣場最低購買 3 件（口味可混搭）",
+      "spec_note": "12包 × 8g・每包約 NT$8.8・折扣價；賣場最低購買 3 件（NT$315，口味可混搭）",
       "checked_date": "2026-12-15",
       "url": "https://s.shopee.tw/9fNFS7wqBe",
       "official_url": "https://shopee.tw/product/3170696/28972505629",
@@ -115,26 +115,6 @@
       "rating": 5,
       "review_count": 2971,
       "sold_count": "5,000+ 已售出"
-    },
-    {
-      "group": "drip",
-      "name": "西雅圖 大濾掛咖啡 好市多原盒 50包",
-      "brand": "西雅圖極品咖啡",
-      "store": "一般賣場・多多綠生活館",
-      "store_type": "一般賣場",
-      "price": 725,
-      "bags": 50,
-      "grams_per_bag": 12,
-      "unit_price": 12.1,
-      "price_per_bag": 14.5,
-      "spec_note": "50包 × 12g・每包 NT$14.5",
-      "checked_date": "2026-12-15",
-      "url": "https://s.shopee.tw/115H8D7ZLX",
-      "official_url": "https://shopee.tw/product/9939219/9848430900",
-      "rank": 6,
-      "rating": 5,
-      "review_count": 1007,
-      "sold_count": "2,000+ 已售出"
     }
   ]
 }
