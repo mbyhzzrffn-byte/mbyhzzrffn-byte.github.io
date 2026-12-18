@@ -1,8 +1,8 @@
 {
-  "issue": 10,
+  "issue": 9,
   "slug": "probiotics",
   "title": "益生菌：先看每包／每顆實算價",
-  "subtitle": "總價 ÷ 包數｜粉包和膠囊分開比・附每 100 億菌數換算・5 款蝦皮熱賣益生菌",
+  "subtitle": "總價 ÷ 包數｜粉包和膠囊分開比・附每 100 億菌數換算・4 款蝦皮熱賣成人益生菌",
   "checked_date": "2026-12-18",
   "sub_id": "upprobioticsp10",
   "unit_label": "包",
@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "pack",
-      "title": "粉末條包（3 款）",
+      "title": "粉末條包（2 款）",
       "color": "teal"
     },
     {
@@ -56,24 +56,6 @@
       "rating": 5.0,
       "review_count": "6,919",
       "sold_count": "2萬+"
-    },
-    {
-      "group": "pack",
-      "name": "BHK's 益生菌粉 兒童款 30包",
-      "brand": "BHK's",
-      "store": "BHK's 官方旗艦店",
-      "store_type": "蝦皮商城官方旗艦",
-      "price": 590,
-      "unit_price": 19.7,
-      "unit_label": "包",
-      "spec_note": "30包 1 盒（兒童款，蘋果口味）・標示每包 65 億，每 100 億 NT$30.3；2 盒選項 NT$1,090。",
-      "checked_date": "2026-12-18",
-      "url": "https://s.shopee.tw/8VBMr9FNLw",
-      "official_url": "https://shopee.tw/product/279502765/9088879762",
-      "rank": 3,
-      "rating": 5.0,
-      "review_count": "2,093",
-      "sold_count": "4,000+"
     },
     {
       "group": "cap",
