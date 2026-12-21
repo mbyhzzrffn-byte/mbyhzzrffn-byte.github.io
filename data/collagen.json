@@ -1,0 +1,92 @@
+{
+  "issue": 12,
+  "slug": "collagen",
+  "title": "膠原蛋白粉：先看每 100g 實算價",
+  "subtitle": "總價 ÷ 粉重 × 100g｜4 款蝦皮熱賣膠原蛋白粉",
+  "checked_date": "2026-12-21",
+  "sub_id": "upcollagenp12",
+  "unit_label": "100g",
+  "unit_decimals": 1,
+  "hint": "◀ 單位價越低＝每 100g 膠原蛋白粉越便宜（2026-12-21 頁面價）",
+  "groups": [
+    {
+      "id": "collagen",
+      "title": "膠原蛋白粉（4 款）",
+      "color": "teal"
+    }
+  ],
+  "products": [
+    {
+      "group": "collagen",
+      "name": "統欣生技 膠原蛋白粉 20包/袋",
+      "brand": "統欣生技",
+      "store": "蝦皮直營 _ 生活超市 - 最快當日到",
+      "store_type": "蝦皮直營",
+      "price": 198,
+      "unit_price": 220.0,
+      "unit_label": "100g",
+      "spec_note": "20包/袋，每包 4.5g，共 90g・複方，含膠原蛋白、MSM、穀胱甘肽等・頁面顯示 4 折，頁面價 NT$198（原價 NT$490）。",
+      "checked_date": "2026-12-21",
+      "url": "https://s.shopee.tw/8fUs5ZKrFb",
+      "official_url": "https://shopee.tw/product/50662979/52804493308",
+      "rank": 1,
+      "rating": 5.0,
+      "review_count": 3672,
+      "sold_count": "1萬+"
+    },
+    {
+      "group": "collagen",
+      "name": "三多 SENTOSA 膠原蛋白 300g/罐",
+      "brand": "三多 SENTOSA",
+      "store": "三多官方旗艦店",
+      "store_type": "官方旗艦店",
+      "price": 716,
+      "unit_price": 238.7,
+      "unit_label": "100g",
+      "spec_note": "300g/罐，頁面標示淨重 300 公克・100% 純膠原蛋白、罐裝・頁面顯示 9 折，頁面價 NT$716（原價 NT$795）。",
+      "checked_date": "2026-12-21",
+      "url": "https://s.shopee.tw/8AYbUeMlGY",
+      "official_url": "https://shopee.tw/product/619021814/29700629565",
+      "rank": 2,
+      "rating": 5.0,
+      "review_count": 1089,
+      "sold_count": "3,000+"
+    },
+    {
+      "group": "collagen",
+      "name": "BHK's 100%膠原蛋白粉 30條/盒",
+      "brand": "BHK's",
+      "store": "BHK's 官方旗艦店",
+      "store_type": "官方旗艦店",
+      "price": 690,
+      "unit_price": 766.7,
+      "unit_label": "100g",
+      "spec_note": "30條/盒，每條 3g，共 90g・100% 魚膠原蛋白、隨身包・頁面價 NT$690。",
+      "checked_date": "2026-12-21",
+      "url": "https://s.shopee.tw/8Ks1gxM7vZ",
+      "official_url": "https://shopee.tw/product/279502765/6640300016",
+      "rank": 3,
+      "rating": 5.0,
+      "review_count": 1448,
+      "sold_count": "3,000+"
+    },
+    {
+      "group": "collagen",
+      "name": "FJ豐傑生醫 德國100%膠原蛋白 15包/盒",
+      "brand": "FJ豐傑生醫",
+      "store": "FJ豐傑生醫® 官方旗艦店",
+      "store_type": "官方旗艦店",
+      "price": 480,
+      "unit_price": 1066.7,
+      "unit_label": "100g",
+      "spec_note": "15包/盒，每包 3g，共 45g・100% 單方無添加、隨身包・頁面顯示 8 折，頁面價 NT$480（原價 NT$600）。",
+      "checked_date": "2026-12-21",
+      "url": "https://s.shopee.tw/8VBRtGLUaa",
+      "official_url": "https://shopee.tw/product/33404302/2292006304",
+      "rank": 4,
+      "rating": 5.0,
+      "review_count": 4942,
+      "sold_count": "2萬+"
+    }
+  ]
+}
