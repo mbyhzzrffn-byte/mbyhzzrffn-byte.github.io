@@ -20,6 +20,7 @@ body{margin:0;background:#f6f7f8;color:#1f2328;font-family:-apple-system,BlinkMa
 header.top h1{font-size:24px;line-height:1.3;margin:6px 0 6px;font-weight:800;letter-spacing:.2px}
 .sub{font-size:13px;color:#57606a;margin:0 0 6px}
 .hint{font-size:13px;color:#57606a;margin:0 0 14px}
+.disclosure{font-size:15px;font-weight:700;color:#1f2328;background:#fff7e6;border-radius:10px;padding:10px 12px;margin:0 0 14px}
 .brand{font-size:13px;color:#8b949e;text-align:right;margin-top:22px}
 section.group{background:#fff;border-radius:14px;padding:12px 12px 4px;margin:0 0 16px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
 .group h2{font-size:17px;margin:0 0 10px;padding:6px 10px;border-radius:8px;font-weight:800}
@@ -74,6 +75,8 @@ def render_issue(slug):
         f'<p class="hint">{e(hint)}</p>',
         "</header>",
     ]
+    if d.get("disclosure"):
+        parts.append(f'<p class="disclosure">{e(d["disclosure"])}</p>')
     for g in d["groups"]:
         items = sorted((p for p in d["products"] if p["group"] == g["id"]), key=lambda p: p["rank"])
         if not items:
