@@ -3,11 +3,11 @@
   "slug": "dental-floss",
   "title": "牙線棒：先看每 100 支實算價",
   "subtitle": "總價 ÷ 總支數 × 100 支｜5 款蝦皮熱賣牙線棒",
-  "checked_date": "2026-12-24",
+  "checked_date": "2027-01-01",
   "sub_id": "updentalflossp22",
   "unit_label": "100支",
   "unit_decimals": 1,
-  "hint": "◀ 單位價越低＝每 100 支越便宜（2026-12-24 頁面價）",
+  "hint": "◀ 單位價越低＝每 100 支越便宜（2027-01-01 頁面價）",
   "groups": [
     {
       "id": "dental-floss",
@@ -18,24 +18,6 @@
   "products": [
     {
       "group": "dental-floss",
-      "name": "奈森克林 激細牙線棒 200支/盒",
-      "brand": "奈森克林",
-      "store": "蝦皮直營 _ 生活超市",
-      "store_type": "蝦皮直營",
-      "price": 99,
-      "unit_price": 49.5,
-      "unit_label": "100支",
-      "spec_note": "激細・200支/盒・選規格「激細200支/盒」・限量活動價，特價中，頁面價 NT$99（原價 NT$149）・頁面標示另有優惠開始於 12/25 12:00。",
-      "checked_date": "2026-12-24",
-      "url": "https://s.shopee.tw/7Ag9MTt9u1",
-      "official_url": "https://shopee.tw/product/50662979/44959303459",
-      "rank": 1,
-      "rating": 5,
-      "review_count": "2,123",
-      "sold_count": "7,000+"
-    },
-    {
-      "group": "dental-floss",
       "name": "淨新 超細滑牙線棒 50支/袋",
       "brand": "淨新",
       "store": "JOEKI 揪去購物 收納 家居百貨 口罩 日用品 運動健身 美髮保養 美妝小物",
@@ -44,13 +26,31 @@
       "unit_price": 50,
       "unit_label": "100支",
       "spec_note": "50支/袋・袋裝・頁面顯示 3.3 折，頁面價 NT$25（原價 NT$75）。",
-      "checked_date": "2026-12-24",
+      "checked_date": "2027-01-01",
       "url": "https://s.shopee.tw/6q3IxruQZz",
       "official_url": "https://shopee.tw/product/9638994/19685364278",
-      "rank": 2,
+      "rank": 1,
       "rating": 5,
       "review_count": "9,313",
       "sold_count": "3萬+"
+    },
+    {
+      "group": "dental-floss",
+      "name": "奈森克林 激細牙線棒 200支/盒",
+      "brand": "奈森克林",
+      "store": "蝦皮直營 _ 生活超市",
+      "store_type": "蝦皮直營",
+      "price": 115,
+      "unit_price": 57.5,
+      "unit_label": "100支",
+      "spec_note": "激細・200支/盒・選規格「激細200支/盒」・頁面顯示 7.7 折，頁面價 NT$115（原價 NT$149）・頁面標示另有限時特價開始於 1/2 12:00，未計入。",
+      "checked_date": "2027-01-01",
+      "url": "https://s.shopee.tw/7Ag9MTt9u1",
+      "official_url": "https://shopee.tw/product/50662979/44959303459",
+      "rank": 2,
+      "rating": 5,
+      "review_count": "2,304",
+      "sold_count": "8,000+"
     },
     {
       "group": "dental-floss",
@@ -61,8 +61,8 @@
       "price": 845,
       "unit_price": 70.4,
       "unit_label": "100支",
-      "spec_note": "單線・400支×3包（共 1200 支）・選規格「3包-1200支」・頁面價 NT$845・頁面顯示券後價，活動開始於 12/25 00:00，未計入。",
-      "checked_date": "2026-12-24",
+      "spec_note": "單線・400支×3包（共 1200 支）・選規格「3包-1200支」・頁面價 NT$845（頁面標示券後價）。",
+      "checked_date": "2027-01-01",
       "url": "https://s.shopee.tw/70MjAAtnEy",
       "official_url": "https://shopee.tw/product/77697116/4153736397",
       "rank": 3,
@@ -80,7 +80,7 @@
       "unit_price": 78,
       "unit_label": "100支",
       "spec_note": "1000支・單支獨立包裝・頁面顯示 7.8 折，頁面價 NT$780（原價 NT$999）。",
-      "checked_date": "2026-12-24",
+      "checked_date": "2027-01-01",
       "url": "https://s.shopee.tw/6fjslYv3uw",
       "official_url": "https://shopee.tw/product/61471436/23509602992",
       "rank": 4,
@@ -98,7 +98,7 @@
       "unit_price": 100,
       "unit_label": "100支",
       "spec_note": "雙線・單支包・單支 NT$1，每 100 支以 NT$100 計算・最低購買 100 支（一次至少 NT$100）・頁面另有促銷組合 500 支 NT$399（每 100 支 NT$79.8），未計入。",
-      "checked_date": "2026-12-24",
+      "checked_date": "2027-01-01",
       "url": "https://s.shopee.tw/907nXqmBBQ",
       "official_url": "https://shopee.tw/product/109861350/23878015231",
       "rank": 5,
@@ -106,5 +106,6 @@
       "review_count": "730",
       "sold_count": "60萬+"
     }
-  ]
+  ],
+  "disclosure": "先說一下這裡是分潤連結喔"
 }
